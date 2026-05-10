@@ -1,0 +1,263 @@
+ .{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body {
+  background: #f4f6f9;
+}
+
+.container {
+  display: flex;
+}
+
+.activity {
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+}
+
+.sidebar {
+  width: 250px;
+  background: linear-gradient(#79a6ee, #5a02ff);
+  color: white;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.profile {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.profile img {
+  border-radius: 50%;
+}
+
+.sidebar ul {
+  list-style: none;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.sidebar ul li {
+  padding: 12px;
+  cursor: pointer;
+}
+
+.sidebar ul li:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+
+.main {
+  flex: 2;
+  padding: 20px;
+}
+
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logout {
+  padding: 8px 15px;
+  background: rgb(179, 177, 177);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+
+.cards {
+  display: flex;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.card {
+  flex: 1;
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+}
+
+.blue {
+  background: linear-gradient(to right, #5679b1, #06b6d4);
+}
+
+.orange {
+  background: linear-gradient(to right, #b64f05, #facc15);
+}
+
+.green {
+  background: linear-gradient(to right, #34daa2, #22c55e);
+}
+
+
+.content {
+  display: flex;
+  gap: 20px;
+  width: 650px;
+  height: 350px;
+}
+
+.chart {
+  display: flex;
+  gap: 20px;
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+.logout-1 {
+  padding: 8px 15px;
+  border: none;
+  width: 80px;
+  background: #3b82f6;
+  box-shadow: 4px 3px 4px #14428d ;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.logout-2 {
+  padding: 8px 15px;
+  border: none;
+  width: 80px;
+  color: white;
+  box-shadow: 4px 3px 4px rgb(148, 96, 0) ;
+  border-radius: 20px;
+  background: orange;
+  cursor: pointer;
+}
+
+.logout-3 {
+  padding: 8px 15px;
+  border: none;
+  width: 80px;
+  background: #22c55e;
+  box-shadow: 4px 3px 4px #06973b ;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.dot {
+  display: flex;
+  color: white;
+  background-color: blue;
+  border-radius: 20px;
+  margin-top: 20px;
+  width: 17px;
+  height: 17px;
+}
+
+.dot-2 {
+  display: flex;
+  color: white;
+  background-color: red;
+  border-radius: 20px;
+  margin-top:20px;
+  width: 17px;
+  height: 17px;
+}
+
+.paragraph {
+  display: flex;
+  justify-content: center;
+  color: gray;
+  margin-top: 20px;
+}
+.dashboard {
+  display: flex;
+  gap: 20px;
+  align-items: stretch; 
+}
+.right {
+  flex: 1;
+  display: flex;
+}
+
+.user-activity {
+  flex: 1; 
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+
+.activity-item {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+.avatar {
+    width: 40px;
+    height: 40px;
+    border: 3px solid lightskyblue;
+    background: lightblue;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.details p {
+    margin: 0;
+    font-size: 15px;
+}
+
+.details span {
+    font-size: 12px;
+    color: gray;
+}
+.h3{
+  margin: 15px;
+}
+.h2{
+  margin-bottom: 10px;
+}
+
+.dropdown-btn {
+  padding: 8px 15px;
+  border: none;
+  background: #f1f5f9;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+
+.dropdown-menu {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  width: 180px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  display: none;
+  overflow: hidden;
+}
+.dropdown-menu div {
+  padding: 8px;
+  cursor: pointer;
+}
+
+.dropdown-menu div:hover {
+  background: #f0f0f0;
+}
+
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
